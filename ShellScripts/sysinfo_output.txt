@@ -1,0 +1,19 @@
+==============================================
+ System Report | Arjun | Roll No: 2601010326
+ Date: Fri Dec 11 00:40:42 IST 2026
+==============================================
+
+--- CPU ---
+Model: Apple M5
+Cores: 10
+
+--- Memory ---
+Total: 16G  Used: 15G
+
+--- Top 3 Processes by CPU ---
+User: _windowserver  CPU: 20.1%  Command: /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+User: root  CPU: 3.4%  Command: /usr/libexec/runningboardd
+User: root  CPU: 2.2%  Command: /usr/libexec/opendirectoryd
+
+==============================================
+Report generated successfully.
