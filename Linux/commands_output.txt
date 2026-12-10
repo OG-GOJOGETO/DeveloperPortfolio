@@ -1,0 +1,61 @@
+total 352
+drwxr-x---+ 32 arjun  staff    1024 11 Dec 00:17 .
+drwxr-xr-x   6 root   admin     192  3 Dec 20:47 ..
+-r--------   1 arjun  staff       7  3 Dec 20:51 .CFUserTextEncoding
+drwx------@  6 arjun  staff     192 10 Dec 23:15 .copilot
+drwxr-xr-x@  8 arjun  staff     256  4 Dec 22:06 .cursor
+-rw-r--r--@  1 arjun  staff   22532 10 Dec 23:49 .DS_Store
+-rw-r--r--   1 arjun  staff      87 11 Dec 00:17 .gitconfig
+-rw-------   1 arjun  staff      20  6 Dec 01:53 .lesshst
+drwx------+ 11 arjun  staff     352 10 Dec 23:51 .Trash
+drwxr-xr-x@  6 arjun  staff     192 10 Dec 23:24 .vscode
+drwxr-xr-x@  3 arjun  staff      96 10 Dec 23:15 .vscode-shared
+-rw-------   1 arjun  staff  128249  6 Dec 04:31 .zsh_history
+drwx------  50 arjun  staff    1600 11 Dec 00:17 .zsh_sessions
+drwxr-xr-x   4 arjun  staff     128  5 Dec 14:47 aarjuncs.2.4
+drwxr-xr-x   3 arjun  staff      96  5 Dec 14:47 arjuncs.2.3
+drwxr-xr-x   6 arjun  staff     192  5 Dec 12:20 cse103_backups
+drwxr-xr-x   5 arjun  staff     160  5 Dec 23:13 cse103_lab
+drwxr-xr-x  11 arjun  staff     352  5 Dec 23:13 cse103-lab-LAB3-new
+drwx------+ 12 arjun  staff     384 11 Dec 00:34 Desktop
+drwxr-xr-x   4 arjun  staff     128  6 Dec 01:58 developer-portfolio
+drwxr-xr-x   9 arjun  staff     288 11 Dec 00:18 DeveloperPortfolio
+drwx------+  3 arjun  staff      96  3 Dec 20:47 Documents
+drwx------+ 45 arjun  staff    1440 10 Dec 23:51 Downloads
+-rw-r--r--   1 arjun  staff      19  5 Dec 21:21 LEARNING_ROADMAP.md
+drwx------@ 81 arjun  staff    2592  5 Dec 19:14 Library
+drwx------   3 arjun  staff      96  3 Dec 20:47 Movies
+drwx------+  4 arjun  staff     128  3 Dec 22:45 Music
+drwx------+  4 arjun  staff     128  3 Dec 20:51 Pictures
+drwxr-xr-x@  3 arjun  staff      96  5 Dec 20:49 Postman
+-rw-r--r--   1 arjun  staff      19  5 Dec 21:21 PROGRESS.md
+drwxr-xr-x+  4 arjun  staff     128  3 Dec 20:47 Public
+-rw-r--r--   1 arjun  staff     875  5 Dec 21:21 README.md
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+nikhilsharma     64491 112.3  1.3 435708928 220832   ??  S    Sat11PM   5:11.27 /System/Library/PrivateFrameworks/MediaAnalysis.framework/Versions/A/mediaanalysisd
+nikhilsharma     88150   4.0  1.2 435438224 194208   ??  R    Fri08AM   0:11.96 /System/Library/Frameworks/CoreSpotlight.framework/spotlightknowledged -x
+_windowserver      168   3.7  1.0 437834432 168096   ??  Ss   18Jul26 2564:08.77 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+arjun            78328   1.4  0.1 435295184  13632   ??  S     3Dec26   0:20.67 /usr/libexec/routined LAUNCHED_BY_LAUNCHD
+nikhilsharma     87111   1.0  0.6 440565264  92752   ??  S    Fri08AM   7:32.48 /System/Applications/Mail.app/Contents/MacOS/Mail
+arjun            77111   0.9  0.6 486813712 103424   ??  S    Sun03PM  29:01.14 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/158.0.8127.108/Helpers/Google Chrome Helper (Aperitif).app/Contents/MacOS/Google Chrome Helper (Aperitif) --type=gpu-process --gpu-recent-crash-count=0 --gpu-preferences=WAAAAAAAAACgAACBAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --metrics-shmem-handle=1752395122,r,1809600492130869698,2793301403240785322,262144 --field-trial-handle=1718379636,r,15280993033657521941,5716217416115740091,262144 --variations-seed-version=20261205-030026.815000-production --pseudonymization-salt-handle=1935764596,r,13563483414104420024,1700605731224517868,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=30
+nikhilsharma     87208   0.9  0.5 436011328  84768   ??  S    Fri08AM   5:11.85 /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+arjun             5330   0.8  0.7 435884032 116928   ??  S    12:17AM   0:01.72 /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal
+arjun             2052   0.6  3.7 1955623872 622800   ??  S    11:06PM   2:59.67 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/158.0.8127.108/Helpers/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer) --type=renderer --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=457 --launch-time-ticks=1442979621233 --shared-files --metrics-shmem-handle=1752395122,r,8910967206968840532,8055747833441161769,1572864 --field-trial-handle=1718379636,r,15280993033657521941,5716217416115740091,262144 --variations-seed-version=20261205-030026.815000-production --pseudonymization-salt-handle=1935764596,r,13563483414104420024,1700605731224517868,4 --trace-process-track-uuid=3190709414539996487 --seatbelt-client=169
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   460Gi    16Gi   307Gi     5%    459k  3.2G    0%   /
+devfs            219Ki   219Ki     0Bi   100%     756     0  100%   /dev
+/dev/disk3s6     460Gi   5.0Gi   307Gi     2%       5  3.2G    0%   /System/Volumes/VM
+/dev/disk3s2     460Gi    16Gi   307Gi     5%    1.7k  3.2G    0%   /System/Volumes/Preboot
+/dev/disk3s4     460Gi   1.0Gi   307Gi     1%     518  3.2G    0%   /System/Volumes/Update
+/dev/disk1s2     550Mi   6.0Mi   528Mi     2%       1  5.4M    0%   /System/Volumes/xarts
+/dev/disk1s1     550Mi   5.9Mi   528Mi     2%      42  5.4M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3     550Mi   5.8Mi   528Mi     2%     902  5.4M    0%   /System/Volumes/Hardware
+/dev/disk3s5     460Gi   111Gi   307Gi    27%    1.4M  3.2G    0%   /System/Volumes/Data
+map auto_home      0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+/dev/disk2s1     5.0Gi   1.3Gi   3.7Gi    26%      49   39M    0%   /System/Volumes/Update/SFR/mnt1
+/dev/disk9s1      29Mi    18Mi    11Mi    62%      11  114k    0%   /Volumes/TaskRecorder
+/dev/disk5s1      29Mi    18Mi    11Mi    62%      11  114k    0%   /Volumes/TaskRecorder 2
+/dev/disk7s1      30Mi    18Mi    11Mi    62%      11  115k    0%   /Volumes/TaskRecorder 1
+/dev/disk11s1    1.1Gi   879Mi   228Mi    80%    1.8k  2.3M    0%   /Volumes/Brave Browser
+/dev/disk3s1     460Gi    16Gi   307Gi     5%    459k  3.2G    0%   /System/Volumes/Update/mnt1
+PhysMem: 15G used (3460M wired, 5083M compressor), 88M unused.
