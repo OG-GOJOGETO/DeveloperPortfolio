@@ -54,5 +54,7 @@ My technical resume, a semester-wise learning roadmap (Cybersecurity track), and
 ### LinkedIn profile
 ![LinkedIn profile](Screenshots/linkedin_profile.png)
 
+![LinkedIn projects and education](Screenshots/linkedin_profile_2.png)
+
 ## Tools Used
 Ubuntu (WSL), Bash, Git, GitHub, curl, jq, Markdown
